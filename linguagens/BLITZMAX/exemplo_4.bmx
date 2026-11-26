@@ -1,3 +1,4 @@
-For Local i:Int = 1 To 10
-  Print i
+SuperStrict
+For Local numero:Int = 1 Until 6
+    Print numero * numero
 Next
