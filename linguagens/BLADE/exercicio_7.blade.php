@@ -1,1 +1,3 @@
-Hello, {{ $name }}!
+@isset($author)
+    <p>Autor: {{ $author }}</p>
+@endisset
