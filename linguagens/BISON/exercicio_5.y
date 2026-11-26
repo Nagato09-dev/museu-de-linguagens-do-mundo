@@ -1,9 +1,7 @@
 %{
-#include <stdio.h>
-int yylex();
-void yyerror(const char *s);
+int yylex(void);
+void yyerror(const char *message) { (void)message; }
 %}
-%token HELLO
+%token IF ID
 %%
-start: HELLO { printf("Olá, Mundo!\n"); };
-%%
+comando: IF ID comando | ID ';' ;

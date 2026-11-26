@@ -1,9 +1,7 @@
 %{
-#include <stdio.h>
-int yylex();
-void yyerror(const char *s);
+int yylex(void);
+void yyerror(const char *message) { (void)message; }
 %}
-%token HELLO
+%token NUM
 %%
-start: HELLO { printf("Olá, Mundo!\n"); };
-%%
+expr: NUM | expr '+' NUM ;
