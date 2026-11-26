@@ -1,28 +1,10 @@
-# BITBAKE
+# BitBake
 
-**Ano de Criação:** 2003
+BitBake é o mecanismo de execução de tarefas usado pelo OpenEmbedded e pelo Yocto Project. Seus arquivos de receita normalmente usam `.bb` e combinam metadados (`SUMMARY`, `LICENSE`, `SRC_URI`), expansão de variáveis, tarefas `do_*`, dependências e classes.
 
-## Descrição
+## Conteúdo
 
-Esta pasta contém exemplos de código em BITBAKE, organizados de forma progressiva para facilitar o aprendizado.
+- `exemplo_1.bb` a `exemplo_10.bb`: receitas com metadados, arquivos locais, tarefas de compilação/instalação, dependências, `inherit`, operadores de expansão e variantes.
+- `exercicio_1.bb` a `exercicio_10.bb`: receitas pequenas para praticar as construções básicas.
 
-## Exemplos Inclusos
-
-Os exemplos cobrem os seguintes tópicos:
-
-1. **exemplo_1.bitbake** - Olá Mundo
-2. **exemplo_2.bitbake** - Variáveis e Tipos
-3. **exemplo_3.bitbake** - Controle de Fluxo
-4. **exemplo_4.bitbake** - Loops (Repetições)
-5. **exemplo_5.bitbake** - Funções
-6. **exemplo_6.bitbake** - Estruturas de Dados
-7. **exemplo_7.bitbake** - Tratamento de Erros
-8. **exemplo_8.bitbake** - Manipulação de Strings
-9. **exemplo_9.bitbake** - Matemática
-10. **exemplo_10.bitbake** - Conceito Avançado / Algoritmos
-
-## Como Usar
-
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BITBAKE.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+Os arquivos seguem o [manual oficial de metadados do BitBake](https://docs.yoctoproject.org/bitbake/bitbake-user-manual/bitbake-user-manual-metadata.html) e as convenções de [criação de receitas do Yocto Project](https://docs.yoctoproject.org/dev-manual/new-recipe.html). São exemplos didáticos e não prometem fontes locais que não estão incluídas na pasta. O executável `bitbake` não estava disponível no ambiente, portanto a validação foi estrutural.
