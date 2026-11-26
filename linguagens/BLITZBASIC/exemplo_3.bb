@@ -1,3 +1,6 @@
-If x > 5 Then
-  Print "Maior"
+score = 75
+If score >= 70 Then
+    Print "Aprovado"
+Else
+    Print "Revisar"
 EndIf

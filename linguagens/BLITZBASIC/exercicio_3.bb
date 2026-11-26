@@ -1,1 +1,2 @@
-Select val Case 1 End Select
+idade = 18
+If idade >= 18 Then Print "adulto" Else Print "menor"

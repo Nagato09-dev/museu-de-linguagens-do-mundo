@@ -1,1 +1,3 @@
-While x > 0 Wend
+For n = 1 To 10
+    Print n
+Next

@@ -1,1 +1,3 @@
-Global g = 1
+largura = 640
+altura = 480
+Print largura; " x "; altura

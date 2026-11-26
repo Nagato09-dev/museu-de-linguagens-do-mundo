@@ -1,2 +1,2 @@
-Print "Olá Mundo"
+Print "Olá, BlitzBasic!"
 WaitKey

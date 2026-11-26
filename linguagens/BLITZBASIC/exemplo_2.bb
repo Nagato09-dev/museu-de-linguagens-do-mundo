@@ -1,2 +1,4 @@
-Local x = 10
-Local s$ = "Olá"
+x = 42
+s$ = "BlitzBasic"
+Print x
+Print s$
