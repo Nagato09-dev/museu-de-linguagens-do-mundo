@@ -1,1 +1,2 @@
-"Olá, Mundo!"
+valor ← 42
+•Out valor

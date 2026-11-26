@@ -1,1 +1,2 @@
-"Olá, Mundo!"
+dados ← 1‿2‿3
+•Out ≠ dados

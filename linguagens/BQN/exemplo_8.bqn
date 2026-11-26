@@ -1,1 +1,1 @@
-// Sintaxe para string em BQN
+•Out "BQN" ⍷ "Aprenda BQN"

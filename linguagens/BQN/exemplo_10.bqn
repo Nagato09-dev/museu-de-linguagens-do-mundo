@@ -1,1 +1,2 @@
-// Sintaxe para sort em BQN
+Ordenar ← ⍋
+•Out Ordenar 3‿1‿2

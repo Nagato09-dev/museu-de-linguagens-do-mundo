@@ -1,1 +1,2 @@
-// Sintaxe para list em BQN
+nomes ← "BQN"‿"APL"‿"J"
+•Out nomes
