@@ -1,1 +1,2 @@
-d = {'a': 1}
+valores = [1, 2, 3]
+print len(valores)

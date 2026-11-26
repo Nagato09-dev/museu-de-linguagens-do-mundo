@@ -1,2 +1,5 @@
-if x > 5:
-  print "Maior"
+nota as int = 75
+if nota >= 70:
+    print "aprovado"
+else:
+    print "revisar"

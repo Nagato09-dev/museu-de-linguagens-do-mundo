@@ -1,1 +1,3 @@
-list = [1, 2, 3]
+linguagens = ["Boo", "Python", "C#"]
+for linguagem in linguagens:
+    print linguagem

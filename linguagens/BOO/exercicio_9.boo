@@ -1,1 +1,4 @@
-Math.Abs(-5)
+try:
+    print int("100")
+except:
+    print "erro"
