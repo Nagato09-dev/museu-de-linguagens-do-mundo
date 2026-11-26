@@ -1,3 +1,3 @@
-if (x > 5) {
-  console.log("Maior");
-}
+const notas = [7, 9, 10];
+const aprovadas = notas.filter((nota) => nota >= 7);
+console.log(aprovadas);

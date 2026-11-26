@@ -1,1 +1,2 @@
-process.exit(1);
+const entrada = undefined;
+console.log(entrada ?? "entrada ausente");
