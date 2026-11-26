@@ -1,28 +1,20 @@
-# BRO
+# Bro / Zeek
 
-**Ano de Criação:** 2009
+**Ano de criação:** 1995 (Bro; renomeado Zeek em 2018)
+**Categoria:** monitoramento e análise de tráfego de rede
 
-## Descrição
+Bro é o nome histórico do analisador de redes hoje chamado Zeek. Os scripts desta pasta usam a linguagem de scripts do Zeek para reagir a eventos, manter estado e produzir observações sobre conexões. A extensão moderna usada aqui é `.zeek`; ela evita duplicar os mesmos programas em `.bro`.
 
-Esta pasta contém exemplos de código em BRO, organizados de forma progressiva para facilitar o aprendizado.
+## Conteúdo
 
-## Exemplos Inclusos
+Os exemplos cobrem inicialização, eventos, condicionais, conjuntos de portas, funções, records, campos opcionais, strings, tabelas e geração de notices. Os exercícios são dez scripts curtos e distintos.
 
-Os exemplos cobrem os seguintes tópicos:
+## Execução e validação
 
-1. **exemplo_1.bro** - Olá Mundo
-2. **exemplo_2.bro** - Variáveis e Tipos
-3. **exemplo_3.bro** - Controle de Fluxo
-4. **exemplo_4.bro** - Loops (Repetições)
-5. **exemplo_5.bro** - Funções
-6. **exemplo_6.bro** - Estruturas de Dados
-7. **exemplo_7.bro** - Tratamento de Erros
-8. **exemplo_8.bro** - Manipulação de Strings
-9. **exemplo_9.bro** - Matemática
-10. **exemplo_10.bro** - Conceito Avançado / Algoritmos
+Execute um arquivo com `zeek arquivo.zeek` em uma instalação do Zeek. Quando um exemplo depende de eventos de tráfego, a saída só aparece ao analisar um trace ou interface apropriada. Sem um runtime de rede, a revisão permanece estática e não inventa resultados.
 
-## Como Usar
+## Fontes
 
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BRO.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+- [Zeek Scripting tutorial](https://docs.zeek.org/en/lts/tutorial/scripting/index.html)
+- [Zeek Script Reference](https://docs.zeek.org/en/lts/reference/zeekscript/index.html)
+- [Bro documentation archive](https://old.zeek.org/manual/2.5.5/intro/index.html)
