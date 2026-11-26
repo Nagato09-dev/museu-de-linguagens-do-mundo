@@ -1,1 +1,1 @@
-print "Hello Boo"
+print "Exercício Boo 1"

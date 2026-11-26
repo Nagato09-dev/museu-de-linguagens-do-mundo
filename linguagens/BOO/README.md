@@ -1,28 +1,12 @@
-# BOO
+# Boo
 
-**Ano de Criação:** 2003
+**Categoria:** linguagem orientada a objetos, estaticamente tipada e inspirada em Python para a CLI do .NET
+**Extensão:** `.boo`
 
-## Descrição
+Boo combina indentação significativa, inferência de tipos, anotações `as`, funções, classes, closures e extensibilidade do compilador. Os dez exemplos e dez exercícios usam sintaxe Boo, não Python genérico.
 
-Esta pasta contém exemplos de código em BOO, organizados de forma progressiva para facilitar o aprendizado.
+O compilador `booc`/runtime .NET não está instalado neste ambiente; a PR registra validação estrutural e não inventa uma execução.
 
-## Exemplos Inclusos
-
-Os exemplos cobrem os seguintes tópicos:
-
-1. **exemplo_1.boo** - Olá Mundo
-2. **exemplo_2.boo** - Variáveis e Tipos
-3. **exemplo_3.boo** - Controle de Fluxo
-4. **exemplo_4.boo** - Loops (Repetições)
-5. **exemplo_5.boo** - Funções
-6. **exemplo_6.boo** - Estruturas de Dados
-7. **exemplo_7.boo** - Tratamento de Erros
-8. **exemplo_8.boo** - Manipulação de Strings
-9. **exemplo_9.boo** - Matemática
-10. **exemplo_10.boo** - Conceito Avançado / Algoritmos
-
-## Como Usar
-
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BOO.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+## Fonte
+- [Boo documentation](https://bootest.readthedocs.io/en/latest/)
+- [Boo language repository](https://github.com/boo-lang/boo)

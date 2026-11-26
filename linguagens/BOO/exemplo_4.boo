@@ -1,2 +1,2 @@
-for i in range(10):
-  print i
+for numero in range(1, 6):
+    print numero * numero

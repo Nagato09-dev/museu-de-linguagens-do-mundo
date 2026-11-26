@@ -1,1 +1,2 @@
-assert x > 0
+texto = "Boo"
+print texto.Length
