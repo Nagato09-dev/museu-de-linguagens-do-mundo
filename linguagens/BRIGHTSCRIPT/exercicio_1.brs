@@ -1,3 +1,3 @@
 sub Main()
-    print "Olá, Mundo!"
+    print "Complete este programa para exibir o nome do seu canal."
 end sub

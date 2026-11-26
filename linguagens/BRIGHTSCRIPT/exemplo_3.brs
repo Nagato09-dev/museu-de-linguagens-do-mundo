@@ -1,5 +1,11 @@
-if x > 10 then
-    print "Maior"
-else
-    print "Menor"
-end if
+sub Main()
+    pontuacao = 82
+    if pontuacao >= 90 then
+        nivel = "excelente"
+    else if pontuacao >= 70 then
+        nivel = "aprovado"
+    else
+        nivel = "revisar"
+    end if
+    print "Resultado: "; nivel
+end sub

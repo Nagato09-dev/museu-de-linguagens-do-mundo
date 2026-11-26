@@ -1,28 +1,19 @@
-# BRIGHTSCRIPT
+# BrightScript
 
-**Ano de Criação:** 2009
+**Ano de criação:** 2009
+**Plataforma:** Roku
 
-## Descrição
+BrightScript é a linguagem interpretada usada para definir o comportamento de aplicativos Roku. A coleção usa a sintaxe nativa da linguagem: `sub`/`function`, arrays, associative arrays, tipos dinâmicos, `for each` e componentes da plataforma.
 
-Esta pasta contém exemplos de código em BRIGHTSCRIPT, organizados de forma progressiva para facilitar o aprendizado.
+## Conteúdo
 
-## Exemplos Inclusos
+Os dez exemplos cobrem saída, tipos, decisões, iteração, funções, dados estruturados, valores `invalid`, strings, matemática e contagem em associative arrays. Os dez exercícios são pequenos programas independentes para adaptação. Todos os arquivos usam a extensão `.brs`.
 
-Os exemplos cobrem os seguintes tópicos:
+## Execução
 
-1. **exemplo_1.brightscript** - Olá Mundo
-2. **exemplo_2.brightscript** - Variáveis e Tipos
-3. **exemplo_3.brightscript** - Controle de Fluxo
-4. **exemplo_4.brightscript** - Loops (Repetições)
-5. **exemplo_5.brightscript** - Funções
-6. **exemplo_6.brightscript** - Estruturas de Dados
-7. **exemplo_7.brightscript** - Tratamento de Erros
-8. **exemplo_8.brightscript** - Manipulação de Strings
-9. **exemplo_9.brightscript** - Matemática
-10. **exemplo_10.brightscript** - Conceito Avançado / Algoritmos
+Os arquivos BrightScript são normalmente executados dentro de um canal Roku, pelo fluxo de desenvolvimento da plataforma. Este repositório não finge ter um runtime Roku local; a validação desta pasta é estática, conferindo extensões, delimitadores, entradas e coerência com a referência oficial.
 
-## Como Usar
+## Fonte
 
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BRIGHTSCRIPT.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+- [BrightScript language reference](https://developer.roku.com/dev/docs/brightscript-language-reference)
+- [roAssociativeArray](https://developer.roku.com/dev/docs/roassociativearray)

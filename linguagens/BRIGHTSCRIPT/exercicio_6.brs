@@ -1,3 +1,4 @@
 sub Main()
-    print "Olá, Mundo!"
+    canal = { nome: "Museu", idioma: "pt-BR" }
+    print canal.nome; " - "; canal.idioma
 end sub
