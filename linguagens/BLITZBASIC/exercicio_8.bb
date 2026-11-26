@@ -1,1 +1,2 @@
-Len(s$)
+frase$ = "Blitz Basic"
+Print Len(frase)

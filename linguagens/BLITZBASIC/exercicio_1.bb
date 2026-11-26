@@ -1,1 +1,1 @@
-Print "Hello Blitz"
+Print "Escreva o nome do seu programa"

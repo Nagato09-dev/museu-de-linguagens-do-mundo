@@ -1,28 +1,19 @@
-# BLITZBASIC
+# BlitzBasic
 
-**Ano de Criação:** 2000
+**Categoria:** dialeto BASIC da família Blitz
+**Extensão usada:** `.bb`
 
-## Descrição
+BlitzBasic é um dialeto BASIC voltado a programação geral e desenvolvimento de jogos. A coleção usa comandos clássicos como `Print`, `If...Then`, `For...Next`, `Function`, arrays `Dim`, `Input` e `Select`.
 
-Esta pasta contém exemplos de código em BLITZBASIC, organizados de forma progressiva para facilitar o aprendizado.
+## Conteúdo
 
-## Exemplos Inclusos
+Os dez exemplos cobrem saída, variáveis com type tags, decisões, loops, funções, arrays, entrada, strings, matemática e seleção. Os dez exercícios são programas curtos e distintos.
 
-Os exemplos cobrem os seguintes tópicos:
+## Execução
 
-1. **exemplo_1.blitzbasic** - Olá Mundo
-2. **exemplo_2.blitzbasic** - Variáveis e Tipos
-3. **exemplo_3.blitzbasic** - Controle de Fluxo
-4. **exemplo_4.blitzbasic** - Loops (Repetições)
-5. **exemplo_5.blitzbasic** - Funções
-6. **exemplo_6.blitzbasic** - Estruturas de Dados
-7. **exemplo_7.blitzbasic** - Tratamento de Erros
-8. **exemplo_8.blitzbasic** - Manipulação de Strings
-9. **exemplo_9.blitzbasic** - Matemática
-10. **exemplo_10.blitzbasic** - Conceito Avançado / Algoritmos
+A execução requer uma implementação BlitzBasic compatível. Como o compilador não está disponível neste ambiente, a PR registra apenas validação estrutural e `git diff --check`, sem alegar uma execução local.
 
-## Como Usar
+## Fonte
 
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BLITZBASIC.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+- [Blitz Basic Language Reference — Functions](https://gitbook.ziyuesinicization.site/blitz-basic-language-reference/functions)
+- [BlitzBasic manuals and documentation](https://www.blitzbasic.org/forum/docs.php)
