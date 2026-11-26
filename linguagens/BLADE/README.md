@@ -1,28 +1,18 @@
-# BLADE
+# Blade (Laravel)
 
-**Ano de Criação:** 2011
+**Categoria:** motor de templates do Laravel
+**Extensão usada:** `.blade.php`
 
-## Descrição
+Blade é o sistema de templates incluído no Laravel. Ele combina HTML com interpolação escapada (`{{ }}`), diretivas de controle (`@if`, `@foreach`, `@forelse`), herança de layouts, includes e componentes. Esta pasta trata Blade como template Laravel; não mistura os arquivos com PHP puro.
 
-Esta pasta contém exemplos de código em BLADE, organizados de forma progressiva para facilitar o aprendizado.
+## Conteúdo
 
-## Exemplos Inclusos
+Os dez exemplos cobrem saída escapada, blocos PHP, condicionais, loops, componentes, atributos, verificações de valores, layouts, JSON seguro e slots. Os dez exercícios são templates independentes e distintos.
 
-Os exemplos cobrem os seguintes tópicos:
+## Execução
 
-1. **exemplo_1.blade** - Olá Mundo
-2. **exemplo_2.blade** - Variáveis e Tipos
-3. **exemplo_3.blade** - Controle de Fluxo
-4. **exemplo_4.blade** - Loops (Repetições)
-5. **exemplo_5.blade** - Funções
-6. **exemplo_6.blade** - Estruturas de Dados
-7. **exemplo_7.blade** - Tratamento de Erros
-8. **exemplo_8.blade** - Manipulação de Strings
-9. **exemplo_9.blade** - Matemática
-10. **exemplo_10.blade** - Conceito Avançado / Algoritmos
+Os templates precisam de um projeto Laravel para serem compilados pelo motor Blade. A validação desta coleção é estrutural e estática quando o framework não está instalado; não é afirmado um render que não foi executado.
 
-## Como Usar
+## Fonte
 
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BLADE.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+- [Blade Templates — Laravel](https://laravel.com/docs/12.x/blade)

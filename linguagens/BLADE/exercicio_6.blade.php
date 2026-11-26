@@ -1,1 +1,1 @@
-Hello, {{ $name }}!
+<button {{ $attributes->merge(['type' => 'button']) }}>{{ $label }}</button>

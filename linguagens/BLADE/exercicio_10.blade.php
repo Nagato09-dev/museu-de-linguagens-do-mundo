@@ -1,1 +1,3 @@
-Hello, {{ $name }}!
+@verbatim
+    <div id="app">{{ message }}</div>
+@endverbatim

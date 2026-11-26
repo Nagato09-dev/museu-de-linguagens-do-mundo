@@ -1,3 +1,5 @@
-@foreach($items as $item)
-    {{ $item }}
+<ul>
+@foreach ($languages as $language)
+    <li>{{ $language }}</li>
 @endforeach
+</ul>

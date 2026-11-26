@@ -1,5 +1,5 @@
-@if($x > 10)
-    Maior
+@if ($items->isEmpty())
+    <p>Nenhum item encontrado.</p>
 @else
-    Menor
+    <p>{{ $items->count() }} itens encontrados.</p>
 @endif
