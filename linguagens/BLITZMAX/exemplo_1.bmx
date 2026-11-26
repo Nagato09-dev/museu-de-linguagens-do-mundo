@@ -1,1 +1,2 @@
-Print "Olá Mundo"
+SuperStrict
+Print "Olá, BlitzMax!"

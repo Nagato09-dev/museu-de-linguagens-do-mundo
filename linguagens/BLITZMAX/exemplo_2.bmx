@@ -1,2 +1,4 @@
-Local x:Int = 10
-Local s:String = "Olá"
+SuperStrict
+Local titulo:String = "BlitzMax"
+Local ano:Int = 2004
+Print titulo + " (" + ano + ")"

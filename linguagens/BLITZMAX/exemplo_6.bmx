@@ -1,1 +1,5 @@
-Local list:Int[] = [1, 2, 3]
+SuperStrict
+Local nomes:String[] = ["BASIC", "BlitzMax", "Monkey"]
+For Local nome:String = EachIn nomes
+    Print nome
+Next
