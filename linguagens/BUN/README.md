@@ -1,28 +1,20 @@
-# BUN
+# Bun
 
-**Ano de Criação:** 2022
+**Ano de lançamento:** 2022
+**Categoria:** runtime, gerenciador de pacotes, bundler e test runner para JavaScript/TypeScript
 
-## Descrição
+Os arquivos desta pasta usam JavaScript executável diretamente pelo Bun. O runtime também suporta TypeScript, mas estes exemplos mantêm a extensão `.js` para deixar a sintaxe explícita. Eles mostram APIs e recursos reais do runtime, sem tratar Bun como uma linguagem separada: `Bun.version`, `Bun.file`, `Bun.serve` e APIs padrão de JavaScript aparecem em conjunto.
 
-Esta pasta contém exemplos de código em BUN, organizados de forma progressiva para facilitar o aprendizado.
+## Conteúdo
 
-## Exemplos Inclusos
+Os dez exemplos cobrem saída, tipos, filtros, iteração, funções, objetos, leitura de arquivo, strings, recursão e `Map`. Os dez exercícios são programas independentes, cada um com uma ideia específica.
 
-Os exemplos cobrem os seguintes tópicos:
+## Execução e validação
 
-1. **exemplo_1.bun** - Olá Mundo
-2. **exemplo_2.bun** - Variáveis e Tipos
-3. **exemplo_3.bun** - Controle de Fluxo
-4. **exemplo_4.bun** - Loops (Repetições)
-5. **exemplo_5.bun** - Funções
-6. **exemplo_6.bun** - Estruturas de Dados
-7. **exemplo_7.bun** - Tratamento de Erros
-8. **exemplo_8.bun** - Manipulação de Strings
-9. **exemplo_9.bun** - Matemática
-10. **exemplo_10.bun** - Conceito Avançado / Algoritmos
+Com Bun instalado, execute um arquivo com `bun run exemplo_1.js` ou valide a pasta com `bun check`. Neste ambiente, a validação também usa a sintaxe JavaScript/TypeScript e não afirma execução quando o runtime não estiver disponível.
 
-## Como Usar
+## Fontes
 
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BUN.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+- [Bun Runtime](https://bun.com/docs/runtime)
+- [Bun APIs](https://bun.com/docs/runtime/bun-apis)
+- [Bun SQLite](https://bun.com/docs/runtime/sqlite)

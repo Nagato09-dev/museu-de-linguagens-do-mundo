@@ -1,1 +1,2 @@
-const list = [1, 2, 3];
+const linguagem = { nome: "Bun", versao: Bun.version, nativo: true };
+console.log(linguagem);
