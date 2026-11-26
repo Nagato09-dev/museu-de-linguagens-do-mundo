@@ -1,3 +1,4 @@
-event zeek_init() {
-    print "Olá, Mundo!";
-}
+event zeek_init()
+    {
+    print "Olá, Zeek (antigo Bro)!";
+    }
