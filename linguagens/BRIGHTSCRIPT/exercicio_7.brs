@@ -1,3 +1,4 @@
 sub Main()
-    print "Olá, Mundo!"
+    entrada = invalid
+    if entrada = invalid then print "entrada ausente"
 end sub

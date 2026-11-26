@@ -1,3 +1,6 @@
-for i = 1 to 5
-    print i
-next
+sub Main()
+    linguagens = ["BASIC", "Bash", "Bun", "BrightScript"]
+    for each linguagem in linguagens
+        print linguagem
+    end for
+end sub
