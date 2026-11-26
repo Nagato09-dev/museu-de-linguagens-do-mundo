@@ -1,28 +1,13 @@
 # BQN
 
-**Ano de Criação:** 2020
+**Categoria:** linguagem moderna de arrays, relacionada à família APL
+**Extensão:** `.bqn`
 
-## Descrição
+BQN trabalha com arrays multidimensionais, funções, modificadores e composição. A coleção usa atribuição `←`, argumentos `𝕩`/`𝕨`, fold `´`, range `↕`, ordenação `⍋`, reshape e saída `•Out`.
 
-Esta pasta contém exemplos de código em BQN, organizados de forma progressiva para facilitar o aprendizado.
+Os exemplos e exercícios foram escritos para a implementação BQN descrita na documentação oficial. Sem o interpretador `bqn` instalado, a validação local é estrutural e não afirma resultados de execução.
 
-## Exemplos Inclusos
-
-Os exemplos cobrem os seguintes tópicos:
-
-1. **exemplo_1.bqn** - Olá Mundo
-2. **exemplo_2.bqn** - Variáveis e Tipos
-3. **exemplo_3.bqn** - Controle de Fluxo
-4. **exemplo_4.bqn** - Loops (Repetições)
-5. **exemplo_5.bqn** - Funções
-6. **exemplo_6.bqn** - Estruturas de Dados
-7. **exemplo_7.bqn** - Tratamento de Erros
-8. **exemplo_8.bqn** - Manipulação de Strings
-9. **exemplo_9.bqn** - Matemática
-10. **exemplo_10.bqn** - Conceito Avançado / Algoritmos
-
-## Como Usar
-
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BQN.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+## Fonte
+- [BQN documentation](https://mlochbaum.github.io/BQN/doc/index.html)
+- [BQN quick start](https://mlochbaum.github.io/BQN/doc/quick.html)
+- [BQN specification](https://mlochbaum.github.io/BQN/spec/index.html)

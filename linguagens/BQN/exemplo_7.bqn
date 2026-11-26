@@ -1,1 +1,2 @@
-// Sintaxe para error em BQN
+texto ← "  BQN  "
+•Out texto

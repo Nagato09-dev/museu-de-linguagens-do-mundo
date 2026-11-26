@@ -1,1 +1,2 @@
-{x>10?"Maior";"Menor"}
+nota ← 75
+•Out (nota ≥ 70)
